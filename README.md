@@ -12,7 +12,8 @@ Capabilities of a multilayer switch include:
 
 ## Topology
 
-<img width="652" height="321" alt="Screenshot 2026-06-23 164645" src="https://github.com/user-attachments/assets/13167e64-0a1f-4be2-8fa7-a4515c231efe" />
+<img width="652" height="321" alt="Screenshot 2026-06-23 164645" src="https://github.com/user-attachments/assets/e4cad6fc-1c88-4437-9c71-0de3b966c8fb" />
+
 
 
 > **Devices:** CYS (Multilayer Switch), S1 (Access Switch), PC0–PC5, ISP Cloud
